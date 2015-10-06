@@ -33,7 +33,18 @@ Cmnd_Alias JUPYTER_CMD = /usr/local/bin/sudospawner
 # of the above users without prompting for a password
 rhea ALL=(JUPYTER_USERS) NOPASSWD:JUPYTER_CMD
 ```
-It might be usefull to modifiy ```secure_path``` to add commands in path
+It might be usefull to modifiy ```secure_path``` to add commands in path.
+
+As an alternative to add every user to the ```/etc/sudoers``` file, you can use a group in the last line, instead of JUPYTER_USERS:
+```bash
+rhea ALL=(%jupyterhub) NOPASSWD:JUPYTER_CMD
+```
+
+Provided that the ```jupyterhub``` group exists, there will be no need to edit ```/etc/sudoers``` again. A new user will gain access to the application easily just getting added to the group:
+
+```bash
+$ adduser -G jupyterhub newuser
+```
 
 ## Test sudo setup:
 
