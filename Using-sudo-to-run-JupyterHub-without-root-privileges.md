@@ -94,7 +94,7 @@ If you want jupyterhub to serve pages on a restrict port (such as port 80 for ht
 
     sudo setcap 'cap_net_bind_service=+ep' /usr/bin/node
 
-However, you may want to further understand the consequences of this. See: https://gist.github.com/gadr/6389682
+However, you may want to further understand the consequences of this.
 
 You may also be interested in limiting the amount of CPU any process can use on your server. `cpulimit` is a useful tool that is available for many Linux distributions' packaging system. This can be used to keep any user's process from using too much CPU cycles. You can configure it accoring to [these instructions](http://ubuntuforums.org/showthread.php?t=992706).
 
