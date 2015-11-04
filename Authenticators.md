@@ -2,6 +2,6 @@ Custom Authenticators for JupyterHub:
 
   - [MediaWiki OAuth](https://github.com/yuvipanda/mwoauthenticator)
   - [GitHub OAuth](https://github.com/jupyter/oauthenticator)
-  - [Local+GitHub OAuth](https://github.com/compmodels/jupyterhub-deploy/blob/master/roles/jupyterhub/files/docker_oauth.py) (from within a Docker container)
   - [Google OAuth](https://github.com/ryanlovett/jh-google-oauthenticator)
+  - [Local+Google OAuth](https://github.com/compmodels/jupyterhub/blob/master/docker_oauth.py) (from within a Docker container)
 
