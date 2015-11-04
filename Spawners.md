@@ -5,4 +5,4 @@ Custom Spawners for JupyterHub:
     - [dockerspawner.SystemUserSpawner](https://github.com/jupyter/dockerspawner/blob/master/dockerspawner/systemuserspawner.py), for spawning Docker containers with an environment and home directory for each user
 - [SudoSpawner](https://github.com/jupyter/sudospawner)
 - [RemoteSpawner](https://github.com/zonca/remotespawner)
-- [SwarmSpawner](https://github.com/compmodels/jupyterhub-deploy/blob/master/roles/jupyterhub/files/swarmspawner.py), for spawning containers using Docker Swarm
+- [SwarmSpawner](https://github.com/compmodels/jupyterhub/blob/master/swarmspawner.py), for spawning containers using Docker Swarm
