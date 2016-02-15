@@ -7,3 +7,4 @@ Custom Spawners for JupyterHub:
 - [BatchSpawner](https://github.com/mbmilligan/batchspawner) for spawning remote servers using batch systems (Torque, PBS, Slurm, etc)
 - [RemoteSpawner](https://github.com/zonca/remotespawner)
 - [SwarmSpawner](https://github.com/compmodels/jupyterhub/blob/master/swarmspawner.py), for spawning containers using Docker Swarm
+- [SimpleSpawner](https://github.com/yuvipanda/jupyterhub-simplespawner), for testing purposes.
