@@ -145,9 +145,8 @@ And try logging in.
 ### SELinux
 
 If you still get a generic `Permission denied` `PermissionError`, it's possible SELinux is blocking you.  
-Here's how you can make a module to allow this:
-
-    # Put this in sudo_exec_selinux.te:
+Here's how you can make a module to allow this.
+First, put this in a file sudo_exec_selinux.te:
 ```
 module sudo_exec 1.1;
 
@@ -160,6 +159,7 @@ require {
 #============= unconfined_t ==============
 allow unconfined_t sudo_exec_t:file entrypoint;
 ```
+Then run all of these commands as root:
     $ checkmodule -M -m -o sudo_exec_selinux.mod sudo_exec_selinux.te
     $ semodule_package -o sudo_exec_selinux.pp -m sudo_exec_selinux.mod
     $ semodule -i sudo_exec_selinux.pp
