@@ -160,6 +160,7 @@ require {
 allow unconfined_t sudo_exec_t:file entrypoint;
 ```
 Then run all of these commands as root:
+
     $ checkmodule -M -m -o sudo_exec_selinux.mod sudo_exec_selinux.te
     $ semodule_package -o sudo_exec_selinux.pp -m sudo_exec_selinux.mod
     $ semodule -i sudo_exec_selinux.pp
