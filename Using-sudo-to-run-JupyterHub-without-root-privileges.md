@@ -144,7 +144,7 @@ And try logging in.
 
 ### SELinux
 
-If you still get a generic Permission denied PermissionError, it's possible SELinux is blocking you.  
+If you still get a generic `Permission denied` `PermissionError`, it's possible SELinux is blocking you.  
 Here's how you can make a module to allow this:
 
     # Put this in sudo_exec_selinux.te:
