@@ -141,3 +141,25 @@ and use that as the CWD when launching the server.
     $ sudo -u rhea jupyterhub --JupyterHub.spawner_class=sudospawner.SudoSpawner
 
 And try logging in.
+
+### SELinux
+
+If you still get a generic Permission denied PermissionError, it's possible SELinux is blocking you.  
+Here's how you can make a module to allow this:
+
+    # Put this in sudo_exec_selinux.te:
+```
+module sudo_exec 1.1;
+
+require {
+        type unconfined_t;
+        type sudo_exec_t;
+        class file { read entrypoint };
+}
+
+#============= unconfined_t ==============
+allow unconfined_t sudo_exec_t:file entrypoint;
+```
+    $ checkmodule -M -m -o sudo_exec_selinux.mod sudo_exec_selinux.te
+    $ semodule_package -o sudo_exec_selinux.pp -m sudo_exec_selinux.mod
+    $ semodule -i sudo_exec_selinux.pp
