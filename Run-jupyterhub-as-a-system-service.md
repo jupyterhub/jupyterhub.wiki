@@ -16,5 +16,22 @@ $ sudo update-rc.d jupyterhub defaults
 $ sudo rcconf
 ```
 
+# CentOS/Fedora/Generic systemd
+Save this as `/lib/systemd/system/jupyterhub.service`:
+```
+[Unit]
+Description=Jupyterhub
+
+[Service]
+User=jupyterhub
+ExecStart=/usr/bin/jupyterhub --JupyterHub.spawner_class=sudospawner.SudoSpawner
+WorkingDirectory=/etc/jupyterhub
+
+[Install]
+WantedBy=multi-user.target
+```
+Now run: `sudo systemctl daemon-reload`.  That's it!  Now you can use `sudo systemctl <start|stop|status> jupyterhub`.
+
+
 # Other
 You may want to check https://github.com/jupyter/jupyterhub/issues/317 or share your tips ;)
