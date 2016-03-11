@@ -17,7 +17,7 @@ $ sudo rcconf
 ```
 
 # CentOS/Fedora/Generic systemd
-Save this as `/lib/systemd/system/jupyterhub.service`:
+Assuming you're using /etc/jupyterhub for your configs, save this as `/lib/systemd/system/jupyterhub.service`:
 ```
 [Unit]
 Description=Jupyterhub
