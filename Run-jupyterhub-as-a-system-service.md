@@ -30,6 +30,9 @@ WorkingDirectory=/etc/jupyterhub
 [Install]
 WantedBy=multi-user.target
 ```
+
+*NOTE*: You may need to add `After=network-online.target` in the `[Unit]` section, otherwise enabling this as a service on boot will fail if networking hasn't loaded yet.
+
 Now run: `sudo systemctl daemon-reload`.  That's it!  Now you can use `sudo systemctl <start|stop|status> jupyterhub`.
 
 
