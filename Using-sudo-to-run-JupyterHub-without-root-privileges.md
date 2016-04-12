@@ -164,3 +164,8 @@ Then run all of these commands as root:
     $ checkmodule -M -m -o sudo_exec_selinux.mod sudo_exec_selinux.te
     $ semodule_package -o sudo_exec_selinux.pp -m sudo_exec_selinux.mod
     $ semodule -i sudo_exec_selinux.pp
+
+
+### PAM session errors
+
+If the PAM authentication doesn't work and you see errors for `login:session-auth`, or similar, considering updating to `master` and/or incorporating this commit https://github.com/jupyter/jupyterhub/commit/40368b8f555f04ffdd662ffe99d32392a088b1d2 and configuration option, `c.PAMAuthenticator.open_sessions = False`.
