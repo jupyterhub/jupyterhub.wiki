@@ -1,25 +1,21 @@
 This page explains how to deploy JupyterHub on AWS using DockerSwarm
 
 1. Starting your virtual machine
-
-* Go to the AWS console from your preferred browser
-* Start a new machine using an instance type (c4.2xlarge) and Ubuntu Trusty 14.04
-* [Once started I have added my machine to my domain using Route 53]
-
+    * Go to the AWS console from your preferred browser
+    * Start a new machine using an instance type (c4.2xlarge) and Ubuntu Trusty 14.04
+    * [Once started I have added my machine to my domain using Route 53]
 2. Use letsencrypt to generate your keys for the server
+    * Connect to your machine using _ssh -i <path_to_your_private_key> ubuntu@<your_public_ip>_
+    * You will need git installed:
+        `$sudo apt-get update`
 
-* Connect to your machine using _ssh -i <path_to_your_private_key> ubuntu@<your_public_ip>_
-* You will need git installed:
+        `$sudo apt-get install git`
 
-`$sudo apt-get update`
+    * Install letsencrypt
 
-`$sudo apt-get install git`
+        `$git clone https://github.com/letsencrypt/letsencrypt`
 
-* Install letsencrypt
-
-`$git clone https://github.com/letsencrypt/letsencrypt`
-
-`$cd letsencrypt`
+        `$cd letsencrypt`
 
 `$./letsencrypt-auto  certonly --standalone -v -d jupyter.your.domain`
 
