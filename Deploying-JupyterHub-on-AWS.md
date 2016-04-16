@@ -3,6 +3,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
 1. Starting your virtual machine
     * Go to the AWS console from your preferred browser
     * Start a new machine using an instance type (c4.2xlarge) and Ubuntu Trusty 14.04
+    * Security group is configured to have 80, 443 & 8080 opened
     * [Once started I have added my machine to my domain using Route 53]
 2. Use letsencrypt to generate your keys for the server
     * Connect to your machine using
