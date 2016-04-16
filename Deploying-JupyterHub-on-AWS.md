@@ -1,4 +1,4 @@
-This page explains how to deploy JupyterHub on AWS using DockerSwarm
+This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterHub will run on https with lower priviledges (i.e. using ubuntu user).
 
 1. Starting your virtual machine
     * Go to the AWS console from your preferred browser
