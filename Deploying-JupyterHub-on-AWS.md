@@ -12,12 +12,15 @@ This page explains how to deploy JupyterHub on AWS using DockerSwarm
 * You will need git installed:
 
 `$sudo apt-get update`
+
 `$sudo apt-get install git`
 
 * Install letsencrypt
 
 `$git clone https://github.com/letsencrypt/letsencrypt`
+
 `$cd letsencrypt`
+
 `$./letsencrypt-auto  certonly --standalone -v -d jupyter.your.domain`
 
 3. Install Docker
