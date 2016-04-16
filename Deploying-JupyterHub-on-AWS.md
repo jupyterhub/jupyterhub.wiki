@@ -7,36 +7,34 @@ This page explains how to deploy JupyterHub on AWS using DockerSwarm
 2. Use letsencrypt to generate your keys for the server
     * Connect to your machine using
 
-        `ssh -i <path_to_your_private_key> ubuntu@<your_public_ip>`
+        ` ssh -i <path_to_your_private_key> ubuntu@<your_public_ip>`
     * You will need git installed:
 
-        `$sudo apt-get update`
+        `$ sudo apt-get update`
 
-        `$sudo apt-get install git`
+        `$ sudo apt-get install git`
     * Install letsencrypt
 
-        `$git clone https://github.com/letsencrypt/letsencrypt`
+        `$ git clone https://github.com/letsencrypt/letsencrypt`
 
-        `$cd letsencrypt`
+        `$ cd letsencrypt`
 
-        `$./letsencrypt-auto  certonly --standalone -v -d jupyter.your.domain`
+        `$ ./letsencrypt-auto  certonly --standalone -v -d jupyter.your.domain`
 3. Install Docker
     * Add the GPG repository key
 
-        `sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D`
+        `$ sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D`
 
     * Add an entry to the apt source files
  
-        `echo  "deb https://apt.dockerproject.org/repo ubuntu-trusty main" | sudo tee /etc/apt/sources.list.d/docker.list >/dev/null`
-
+        `$ echo  "deb https://apt.dockerproject.org/repo ubuntu-trusty main" | sudo tee /etc/apt/sources.list.d/docker.list >/dev/null`
     * Install the package
 
         `$ sudo apt-get update; sudo apt-get upgrade docker-engine`
 
     * Create a docker group and add ubuntu to that group
 
-        `$sudo usermod -aG docker ubuntu`
-
+        `$ sudo usermod -aG docker ubuntu`
     * Logout and login again - this insure the user is running with the appropriate privilege
 
     * Test your installation
