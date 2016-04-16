@@ -40,3 +40,21 @@ This page explains how to deploy JupyterHub on AWS using DockerSwarm
     * Test your installation
 
         `$ docker run hello-world`
+4. Install JupyterHub
+
+    * Install Python 3 & pip
+
+        `sudo apt-get install python3-pip`
+    * Install npm and dependencies
+
+        `sudo apt-get install npm nodejs-legacy`
+
+        `sudo npm install -g configurable-http-proxy`
+    * Install JupyterHub
+
+        `$ sudo pip3 install jupyterhub`
+5. Configurating JupyterHub
+
+    * Generate the config file
+
+        `$ jupyterhub --generate-config`
