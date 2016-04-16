@@ -63,3 +63,24 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
     * Generate the config file
 
         `$ jupyterhub --generate-config`
+
+    * Add the following line to jupyter_config.py
+
+        `c.JupyterHub.authenticator_class = 'oauthenticator.GitHubOAuthenticator'`
+        `c.GitHubOAuthenticator.oauth_callback_url = 'https://<host.domain.name>/hub/oauth_callback'`
+        `# the following 2 values are obtained from Github`
+        `c.GitHubOAuthenticator.client_id = 'your_client_id'`
+        `c.GitHubOAuthenticator.client_secret = 'your_client_secret'`
+        `c.JupyterHub.config_file = 'jupyterhub_config.py'`
+        `# You can use openssl rand -hex 64 to generate the secret`
+        `c.JupyterHub.cookie_secret = b'your_cookie_secret'`
+        `c.JupyterHub.ip = 'your_public_ip'`
+        `c.JupyterHub.port = 8443`
+        `# You can use openssl rand -hex 64 to generate the token`
+        `c.JupyterHub.proxy_auth_token = 'your_proxy_auth_token'`
+        `c.JupyterHub.ssl_cert = '/etc/letsencrypt/live/<host.domain.name>/fullchain.pem'`
+        `c.JupyterHub.ssl_key = '/etc/letsencrypt/live/<host.domain.name>/privkey.pem'`
+
+    * Use iptable to NAT 8443 to https
+
+        `$ sudo iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to 8443`
