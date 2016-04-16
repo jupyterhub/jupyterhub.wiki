@@ -21,12 +21,28 @@ This page explains how to deploy JupyterHub on AWS using DockerSwarm
 
         `$./letsencrypt-auto  certonly --standalone -v -d jupyter.your.domain`
 3. Install Docker
-    * Add this to 
+    * Add the GPG repository key
 
-        `curl -fsSL https://get.docker.com/gpg | sudo apt-key add -`
+        `sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D`
+
+    * Add an entry to 
  
-        `sudo vi /etc/apt/sources.list.d/docker.list`
+        `$sudo cat << EOF > /etc/apt/sources.list.d/docker.list`
+
+        `deb https://apt.dockerproject.org/repo ubuntu-precise main`'
+
+        `EOF`
 
     * Install the package
 
-        ``
+        `$sudo apt-get upgrade docker-engine`
+
+    * Create a docker group and add ubuntu to that group
+
+        `$sudo usermod -aG docker ubuntu`
+
+    * Logout and login again - this insure the user is running with the appropriate privilege
+
+    * Test your installation
+
+        `$ docker run hello-world`
