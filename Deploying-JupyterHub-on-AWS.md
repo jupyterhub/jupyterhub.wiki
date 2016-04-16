@@ -38,6 +38,10 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
         `$ sudo usermod -aG docker ubuntu`
     * Logout and login again - this insure the user is running with the appropriate privilege
 
+    * Start Docker
+
+        `sudo service docker start`
+
     * Test your installation
 
         `$ docker run hello-world`
