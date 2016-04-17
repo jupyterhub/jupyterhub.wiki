@@ -83,8 +83,10 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
 
         # https on :8443
         c.JupyterHub.port = 8443
-        c.JupyterHub.ssl_key = pjoin(ssl_dir, 'ssl.key')
-        c.JupyterHub.ssl_cert = pjoin(ssl_dir, 'ssl.cert')
+        # c.JupyterHub.ssl_key = pjoin(ssl_dir, 'ssl.key')
+        # c.JupyterHub.ssl_cert = pjoin(ssl_dir, 'ssl.cert')
+        c.JupyterHub.ssl_key = '/etc/letsencrypt/live/<host.domain.name>/privkey.pem'
+        c.JupyterHub.ssl_cert = '/etc/letsencrypt/live/<host.domain.name>/fullchain.pem'
 
         # put the JupyterHub cookie secret and state db
         # in /var/run/jupyterhub
