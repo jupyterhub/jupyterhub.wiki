@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Authenticators**
+
 Custom Authenticators for JupyterHub:
 
   - [GitHub/BitBucket/MediaWiki/CILogon OAuth](https://github.com/jupyter/oauthenticator)
