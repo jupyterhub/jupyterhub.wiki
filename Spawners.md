@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Spawners**
+
 Custom Spawners for JupyterHub:
 
 - [DockerSpawner](https://github.com/jupyter/dockerspawner), which actually has two different spawners in it:
