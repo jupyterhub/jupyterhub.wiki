@@ -68,6 +68,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
     * Go and create the OAUTH token by visiting this [url](https://github.com/settings/applications/new)
 
     * Create the following `jupyter_config.py` file
+
 ```
         # jupyterhub_config.py
         c = get_config()
@@ -114,6 +115,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
 ```     
 
     * Start JupyterHub    
+
 ```
         $ export OAUTH_CALLBACK_URL=https://<host.domain.name>/hub/oauth_callback
         $ export GITHUB_CLIENT_ID=<client id from Github>
