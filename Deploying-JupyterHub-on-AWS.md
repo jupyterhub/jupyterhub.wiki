@@ -4,7 +4,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
     * Go to the AWS console from your preferred browser
     * Start a new machine using an instance type (c4.2xlarge) and Ubuntu Trusty 14.04
     * Security group is configured to have 22, 80 & 443 opened
-    * [Once started I have added my machine to my domain using Route 53]
+    * [Once started I have added my machine to my domain using Route 53]    
 2. Create server directory
     * `$ sudo mkdir /srv/jupyterhub; sudo chown -R ubuntu:ubuntu /srv/jupyterhub`    
 3. Use letsencrypt to generate your keys for the server
@@ -65,11 +65,56 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
         `$ sudo pip3 install jupyterhub`
 6. Configurating JupyterHub
 
-    * Go and create the OAUTH token by visiting ``
+    * Go and create the OAUTH token by visiting this [url](https://github.com/settings/applications/new)
 
     * Create the following `jupyter_config.py` file
+``
+# jupyterhub_config.py
+c = get_config()
 
+import os
+pjoin = os.path.join
+
+runtime_dir = os.path.join('/srv/jupyterhub')
+ssl_dir = pjoin(runtime_dir, 'ssl')
+if not os.path.exists(ssl_dir):
+    os.makedirs(ssl_dir)
+
+
+# https on :443
+c.JupyterHub.port = 443
+c.JupyterHub.ssl_key = pjoin(ssl_dir, 'ssl.key')
+c.JupyterHub.ssl_cert = pjoin(ssl_dir, 'ssl.cert')
+
+# put the JupyterHub cookie secret and state db
+# in /var/run/jupyterhub
+c.JupyterHub.cookie_secret_file = pjoin(runtime_dir, 'cookie_secret')
+c.JupyterHub.db_url = pjoin(runtime_dir, 'jupyterhub.sqlite')
+# or `--db=/path/to/jupyterhub.sqlite` on the command-line
+
+# put the log file in /var/log
+c.JupyterHub.log_file = '/var/log/jupyterhub.log'
+
+# use GitHub OAuthenticator for local users
+
+c.JupyterHub.authenticator_class = 'oauthenticator.LocalGitHubOAuthenticator'
+c.GitHubOAuthenticator.oauth_callback_url = os.environ['OAUTH_CALLBACK_URL']
+# create system users that don't exist yet
+c.LocalAuthenticator.create_system_users = True
+
+# specify users and admin
+c.Authenticator.whitelist = {'rgbkrk', 'minrk', 'jhamrick'}
+c.Authenticator.admin_users = {'jhamrick', 'rgbkrk'}
+
+# start single-user notebook servers in ~/assignments,
+# with ~/assignments/Welcome.ipynb as the default landing page
+# this config could also be put in
+# /etc/ipython/ipython_notebook_config.py
+c.Spawner.notebook_dir = '~/assignments'
+c.Spawner.args = ['--NotebookApp.default_url=/notebooks/Welcome.ipynb']
+``
     * Start JupyterHub
+
         `$ jupyterhub -f ./jupyterhub_config.py`            
 
     * Use iptable to NAT 8443 to https
