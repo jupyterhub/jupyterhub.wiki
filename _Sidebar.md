@@ -1,4 +1,4 @@
-[[[https://jupyter.org/assets/main-logo.svg|alt="Jupyter logo"|height=300px|width=300px]]](https://jupyter.org)
+[[[https://jupyter.org/assets/main-logo.svg|alt="Jupyter logo"|height=150px|width=150px]]](https://jupyter.org)
 
 JupyterHub
 ==========
