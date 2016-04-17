@@ -80,7 +80,6 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
         if not os.path.exists(ssl_dir):
             os.makedirs(ssl_dir)
 
-
         # https on :8443
         c.JupyterHub.port = 8443
         c.JupyterHub.ssl_key = pjoin(ssl_dir, 'ssl.key')
