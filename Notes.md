@@ -16,8 +16,7 @@ Notes are pages created by community members to share configuration and environm
 
 [Debugging JupyterHub](Debug-Jupyterhub)
 
-
-**A reminder about security:**
+## Security
 
 [JupyterHub Security Documentation](https://jupyterhub.readthedocs.org/en/latest/getting-started.html#security)
 
