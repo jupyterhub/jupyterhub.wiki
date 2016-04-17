@@ -62,7 +62,8 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
         `sudo npm install -g configurable-http-proxy`
     * Install JupyterHub
 
-        `$ sudo pip3 install jupyterhub`
+        `sudo pip3 install jupyterhub`
+        `sudo pip3 install --upgrade notebook`
 6. Configurating JupyterHub
 
     * Go and create the OAUTH token by visiting this [url](https://github.com/settings/applications/new)
