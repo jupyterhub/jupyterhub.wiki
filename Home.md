@@ -4,5 +4,5 @@
 
 * [[Authenticators]]
 * [[Spawners]]
-* [[Notes]]
+* [[Community Deployment Notes]]
 
