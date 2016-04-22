@@ -64,6 +64,9 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
 
         `sudo pip3 install jupyterhub`
         `sudo pip3 install --upgrade notebook`
+    * Install oauthenticator for GitHub authentication
+
+        `sudo pip3 install oauthenticator`
 6. Configurating JupyterHub
 
     * Go and create the OAUTH token by visiting this [url](https://github.com/settings/applications/new)
@@ -84,8 +87,8 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
 
         # https on :8443
         c.JupyterHub.port = 8443
-        # c.JupyterHub.ssl_key = pjoin(ssl_dir, 'ssl.key')
-        # c.JupyterHub.ssl_cert = pjoin(ssl_dir, 'ssl.cert')
+        # c.JupyterHub.ssl_key = pjoin(ssl_dir, 'privkey.pem')
+        # c.JupyterHub.ssl_cert = pjoin(ssl_dir, 'fullchain.pem')
         c.JupyterHub.ssl_key = '/etc/letsencrypt/live/<host.domain.name>/privkey.pem'
         c.JupyterHub.ssl_cert = '/etc/letsencrypt/live/<host.domain.name>/fullchain.pem'
 
