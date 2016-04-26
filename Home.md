@@ -5,4 +5,7 @@
 * [[Authenticators]]
 * [[Spawners]]
 * [[Community Deployment Notes]]
-
+    - [Deployment and Installation](https://github.com/jupyterhub/jupyterhub/wiki/Community-Deployment-Notes#deployment-and-installation)
+    - [Running JupyterHub](https://github.com/jupyterhub/jupyterhub/wiki/Community-Deployment-Notes#running-jupyterhub)
+    - [Troubleshooting](https://github.com/jupyterhub/jupyterhub/wiki/Community-Deployment-Notes#troubleshooting)
+    - [Security](https://github.com/jupyterhub/jupyterhub/wiki/Community-Deployment-Notes#security)
