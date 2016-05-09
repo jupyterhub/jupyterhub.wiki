@@ -118,14 +118,13 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
         # /etc/ipython/ipython_notebook_config.py
         c.Spawner.notebook_dir = '~/assignments'
         c.Spawner.args = ['--NotebookApp.default_url=/notebooks/Welcome.ipynb']
-```     
-    * Use iptable to NAT 8443 to https
-
-        `$ sudo iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to 8443`
-
-    * Start JupyterHub    
-
 ```
+* Use iptable to NAT 8443 to https 
+```   
+        `$ sudo iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to 8443`
+```
+* Start JupyterHub   
+```   
         $ export OAUTH_CALLBACK_URL=https://<host.domain.name>/hub/oauth_callback
         $ export GITHUB_CLIENT_ID=<client id from Github>
         $ export GITHUB_CLIENT_SECRET=<client secret from Github>
