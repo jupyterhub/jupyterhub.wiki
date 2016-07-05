@@ -26,6 +26,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
      * Store the keys
         `$ mkdir /srv/jupyterhub/ssl`    
         `$ sudo cp /etc/letsencrypt/live/<host.domain.name>/fullchain.pem /etc/letsencrypt/live/<host.domain.name>/privkey.pem /srv/jupyterhub/ssl`    
+
 4. Install Docker
     * Add the GPG repository key
 
@@ -41,6 +42,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
     * Create a docker group and add ubuntu to that group
 
         `$ sudo usermod -aG docker ubuntu`
+
     * Logout and login again - this insure the user is running with the appropriate privilege
 
     * Start Docker
@@ -50,6 +52,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
     * Test your installation
 
         `$ docker run hello-world`
+
 5. Install JupyterHub
 
     * Install Python 3 & pip
@@ -67,7 +70,8 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
     * Install oauthenticator for GitHub authentication
 
         `sudo pip3 install oauthenticator`
-6. Configurating JupyterHub
+
+6. Configuring JupyterHub
 
     * Go and create the OAUTH token by visiting this [url](https://github.com/settings/applications/new)
 
@@ -98,9 +102,6 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
         c.JupyterHub.db_url = pjoin(runtime_dir, 'jupyterhub.sqlite')
         # or `--db=/path/to/jupyterhub.sqlite` on the command-line
 
-        # put the log file in /var/log
-        c.JupyterHub.log_file = '/var/log/jupyterhub.log'
-
         # use GitHub OAuthenticator for local users
 
         c.JupyterHub.authenticator_class = 'oauthenticator.LocalGitHubOAuthenticator'
@@ -115,7 +116,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
         # start single-user notebook servers in ~/assignments,
         # with ~/assignments/Welcome.ipynb as the default landing page
         # this config could also be put in
-        # /etc/ipython/ipython_notebook_config.py
+        # /etc/jupyter/jupyter_notebook_config.py
         c.Spawner.notebook_dir = '~/assignments'
         c.Spawner.args = ['--NotebookApp.default_url=/notebooks/Welcome.ipynb']
 ```
