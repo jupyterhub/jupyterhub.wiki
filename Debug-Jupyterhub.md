@@ -15,7 +15,7 @@ c.SudoSpawner.debug_mediator = True
 ```
 
 Alternatively, you may instead include the ```--debug``` option when you start jupyterhub like so:
-```python
+```shell
 jupyterhub -f /path/to/jupyterhub_config.py --debug
 ```
 
