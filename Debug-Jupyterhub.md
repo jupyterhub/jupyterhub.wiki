@@ -10,7 +10,7 @@ c.Spawner.debug = True
 c.LocalProcessSpawner.debug = True
 ```
 If using [SudoSpawner](https://github.com/jupyter/sudospawner), add:
-```python
+```
 c.SudoSpawner.debug_mediator = True
 ```
 
