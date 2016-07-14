@@ -14,4 +14,7 @@ If using [SudoSpawner](https://github.com/jupyter/sudospawner), add:
 c.SudoSpawner.debug_mediator = True
 ```
 
-All logs will appear in console
+Alternatively, you may instead include the ```--debug``` option when you start jupyterhub like so:
+```jupyterhub -f /path/to/jupyterhub_config.py --debug```
+
+All logs will appear in console.
