@@ -4,13 +4,13 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
     * Go to the AWS console from your preferred browser
     * Start a new machine using an instance type (c4.2xlarge) and Ubuntu Trusty 14.04
     * Security group is configured to have 22, 80 & 443 opened
-    * [Once started I have added my machine to my domain using Route 53]    
+    * [Once started I have added my machine to my domain using Route 53] <br>**_Letsencrypt blacklists amazon.com domains_**    
 2. Create server directory
     * `$ sudo mkdir /srv/jupyterhub; sudo chown -R ubuntu:ubuntu /srv/jupyterhub`    
 3. Use letsencrypt to generate your keys for the server
     * Connect to your machine using
 
-        ` ssh -i <path_to_your_private_key> ubuntu@<your_public_ip>`
+        `$ ssh -i <path_to_your_private_key> ubuntu@<your_public_ip>`
     * You will need git installed:
 
         `$ sudo apt-get update`
@@ -22,7 +22,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
 
         `$ cd letsencrypt`    
      * Generate the keys
-        `$ ./letsencrypt-auto  certonly --standalone -v -d <host.domain.name>`    
+        `$ ./letsencrypt-auto  certonly --standalone -v -d <host.domain.name>`  **_You won't be able to use the amazon.com Public DNS host with letsencrypt_** 
      * Store the keys
         `$ mkdir /srv/jupyterhub/ssl`    
         `$ sudo cp /etc/letsencrypt/live/<host.domain.name>/fullchain.pem /etc/letsencrypt/live/<host.domain.name>/privkey.pem /srv/jupyterhub/ssl`    
