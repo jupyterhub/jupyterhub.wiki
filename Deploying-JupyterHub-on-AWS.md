@@ -66,6 +66,7 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
     * Install JupyterHub
 
         `sudo pip3 install jupyterhub`
+
         `sudo pip3 install --upgrade notebook`
     * Install oauthenticator for GitHub authentication
 
