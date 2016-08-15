@@ -6,4 +6,5 @@ JupyterHub
 - [[Home]] 
 - [[Authenticators]] 
 - [[Spawners]]
-- [[Community Deployment Notes]] 
+- [[Community Deployment Notes]]
+- [[Gallery of JupyterHub Talks and Presentations]]
