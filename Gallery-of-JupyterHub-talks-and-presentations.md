@@ -1,5 +1,3 @@
-# Gallery of JupyterHub talks and presentations
-
 This page is a curated collection of JupyterHub talks and presentations. Feel free to add new content here.
 
 If you add new content, please ensure that for any added talk or presentation includes a title, one sentence description, and links to GitHub repo, video, and slide deck, as available.
