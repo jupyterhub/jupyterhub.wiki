@@ -10,4 +10,3 @@
 - [RemoteSpawner](https://github.com/zonca/remotespawner)
 - [SimpleSpawner](https://github.com/yuvipanda/jupyterhub-simplespawner), for testing purposes.
 - [SudoSpawner](https://github.com/jupyter/sudospawner)
-- [SwarmSpawner](https://github.com/compmodels/jupyterhub/blob/master/swarmspawner.py), for spawning containers using Docker Swarm
