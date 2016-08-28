@@ -132,4 +132,4 @@ This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterH
         $ export GITHUB_CLIENT_SECRET=<client secret from Github>
         $ jupyterhub -f ./jupyterhub_config.py
 ```
-
+Please note that you may need to run the jupyterhub process ( ie. run the command ``jupyterhub -f ./jupyterhub_config.py`` ) using ``sudo`` to avoid permission errors. 
