@@ -1,5 +1,7 @@
 This page explains how to deploy JupyterHub on AWS using Ubuntu Trusty. JupyterHub will run on https with lower priviledges (i.e. using ubuntu user).
 
+> Caution: this information is partially incomplete and thus you may hit some roadblocks when trying to deploy JupyterHub on AWS using these instructions. We are working to update them. Please leave suggestions for improvement on [Issue 708](https://github.com/jupyterhub/jupyterhub/issues/708) 
+
 1. Starting your virtual machine
     * Go to the AWS console from your preferred browser
     * Start a new machine using an instance type (c4.2xlarge) and Ubuntu Trusty 14.04
