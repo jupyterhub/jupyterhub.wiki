@@ -7,6 +7,7 @@ Notes are pages created by community members to share configuration and environm
 * [Deploying JupyterHub on AWS](Deploying-JupyterHub-on-AWS)
 * [Deploying JupyterHub with SELinux and Fedora includes DockerHub image and SaltStack configuration](https://github.com/biviosoftware/salt-conf/tree/master/srv/salt/jupyterhub) shared by @robnagler
 * [Installation of JupyterHub on a Remote Server](Installation-of-Jupyterhub-on-remote-server)
+* [Setting up JupyterHub with SudoSpawner and Anaconda](https://medium.com/@ybarraud/setting-up-jupyterhub-with-sudospawner-and-anaconda-844628c0dbee#.kw6tzx7kc)
 
 
 ## Running JupyterHub
@@ -23,4 +24,3 @@ Notes are pages created by community members to share configuration and environm
 [JupyterHub Security Documentation](https://jupyterhub.readthedocs.org/en/latest/getting-started.html#security)
 
 **IMPORTANT:** In its default configuration, JupyterHub requires SSL encryption (HTTPS) to run. **You should not run JupyterHub without SSL encryption on a public network.**
-
