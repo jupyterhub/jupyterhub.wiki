@@ -10,4 +10,4 @@
 - [RemoteSpawner](https://github.com/zonca/remotespawner)
 - [SimpleSpawner](https://github.com/yuvipanda/jupyterhub-simplespawner), for testing purposes.
 - [SudoSpawner](https://github.com/jupyterhub/sudospawner)
-- [systemdspawner](https://github.com/jupyterhub/systemdspawner)
+- [SystemdSpawner](https://github.com/jupyterhub/systemdspawner), spawns notebooks with the isolation / security benefits of containers without the complexity of image management.
