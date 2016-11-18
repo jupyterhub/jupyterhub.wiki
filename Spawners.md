@@ -6,7 +6,7 @@
 - [DockerSpawner](https://github.com/jupyterhub/dockerspawner), which actually has two different spawners in it:
     - [dockerspawner.DockerSpawner](https://github.com/jupyterhub/dockerspawner/blob/master/dockerspawner/dockerspawner.py), for spawning identical Docker containers for each user
     - [dockerspawner.SystemUserSpawner](https://github.com/jupyterhub/dockerspawner/blob/master/dockerspawner/systemuserspawner.py), for spawning Docker containers with an environment and home directory for each user
-- [ImageSpawner](https://github.com/ryanlovett/imagespawner) for allowing users to choose what Docker image to spawn.
+- [ImageSpawner](https://github.com/ryanlovett/imagespawner) for allowing users to choose which Docker image to spawn.
 - [KubeSpawner](https://github.com/jupyterhub/kubespawner) for use with [Kubernetes](https://k8s.io).
 - [RemoteSpawner](https://github.com/zonca/remotespawner)
 - [SimpleSpawner](https://github.com/yuvipanda/jupyterhub-simplespawner), for testing purposes.
