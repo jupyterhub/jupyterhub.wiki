@@ -131,7 +131,7 @@
 
     # This is an application.
     c.JupyterHub.authenticator_class = 'oauthenticator.GitHubOAuthenticator'
-    c.GitHubOAuthenticator.oauth_callback_url = 'https://your_ip_addrees/hub/oaut$
+    c.GitHubOAuthenticator.oauth_callback_url = 'https://your_ip_addrees/hub/oauth_callback'
     c.GitHubOAuthenticator.client_id = '---­­­­­­­Some cryptic string----­­­­­'
     c.GitHubOAuthenticator.client_secret = '---­­­­­­­Some cryptic string----­­­­­'
     # This is an application.
