@@ -1,6 +1,6 @@
 # Ubuntu/Debian
 
-Save https://gist.github.com/lambdalisue/f01c5a65e81100356379 as `/etc/init.d/jupyterhub` and follow
+Save [https://gist.github.com/lambdalisue/f01c5a65e81100356379](https://gist.githubusercontent.com/lambdalisue/f01c5a65e81100356379/raw/ecf427429f07a6c2d6c5c42198cc58d4e332b425/jupyterhub) as `/etc/init.d/jupyterhub` and follow
 
 ```sh
 $ sudo chmod +x /etc/init.d/jupyterhub
