@@ -12,3 +12,4 @@
 - [SimpleSpawner](https://github.com/yuvipanda/jupyterhub-simplespawner), for testing purposes.
 - [SudoSpawner](https://github.com/jupyterhub/sudospawner)
 - [SystemdSpawner](https://github.com/jupyterhub/systemdspawner), spawns notebooks with the isolation / security benefits of containers without the complexity of image management.
+- [WrapSpawner](https://github.com/jupyterhub/wrapspawner) allows spawner class and options to be chosen at runtime. Includes ProfilesSpawner for doing this from a spawner options form. Formerly part of [BatchSpawner](https://github.com/jupyterhub/batchspawner).
