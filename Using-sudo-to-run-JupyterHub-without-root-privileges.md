@@ -125,7 +125,7 @@ We want our new user to be able to read the shadow passwords, so add it to the s
 
 We can verify that PAM is working, with:
 
-    $ sudo -u rhea python -c "import pamela, getpass; print(pamela.authenticate('$USER', getpass.getpass()))"
+    $ sudo -u rhea python3 -c "import pamela, getpass; print(pamela.authenticate('$USER', getpass.getpass()))"
     Password: [enter your unix password]
 
 ## Make a Directory for JupyterHub
