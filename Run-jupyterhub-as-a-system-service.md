@@ -16,24 +16,6 @@ $ sudo update-rc.d jupyterhub defaults
 $ sudo rcconf
 ```
 
-Or alternatively with systemd
-
-```
-[Unit]
-Description=Jupyterhub
-After=syslog.target network.target
-
-[Service]
-User=root
-Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
-ExecStart=/opt/anaconda3/bin/jupyterhub -f /etc/jupyterhub/jupyterhub_config.py
-
-[Install]
-WantedBy=multi-user.target
-```
-
-*NOTE*: This was for an anaconda3 install and so we added the anaconda3 to the path.
-
 
 # CentOS/Fedora/Generic systemd
 Assuming you're using /etc/jupyterhub for your configs, save this as `/lib/systemd/system/jupyterhub.service`:
