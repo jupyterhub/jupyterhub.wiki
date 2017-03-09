@@ -36,6 +36,25 @@ WantedBy=multi-user.target
 
 Now run: `sudo systemctl daemon-reload`.  That's it!  Now you can use `sudo systemctl <start|stop|status> jupyterhub`.
 
+# Ubuntu/Debian Anaconda3 with systemd
+
+Similar to the above but with a couple changes.
+
+```
+[Unit]
+Description=Jupyterhub
+After=syslog.target network.target
+
+[Service]
+User=root
+Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
+ExecStart=/opt/anaconda3/bin/jupyterhub -f /etc/jupyterhub/jupyterhub_config.py
+
+[Install]
+WantedBy=multi-user.target
+```
+
+*NOTE*: This was for an anaconda3 install and so we added the anaconda3 to the path.
 
 # Other
 You may want to check https://github.com/jupyter/jupyterhub/issues/317 or share your tips ;)
