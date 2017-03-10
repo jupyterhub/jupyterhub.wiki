@@ -38,7 +38,7 @@ Now run: `sudo systemctl daemon-reload`.  That's it!  Now you can use `sudo syst
 
 # Ubuntu/Debian Anaconda3 with systemd
 
-Similar to the above but with a couple changes. Assuming you're using `/etc/anaconda3/jupyterhub` for your configs, save this as `/etc/systemd/system/jupyterhub.service`
+Similar to the above but with a couple changes. Assuming you're using `/opt/anaconda3/jupyterhub` for your configs, save this as `/etc/systemd/system/jupyterhub.service`
 
 ```
 [Unit]
