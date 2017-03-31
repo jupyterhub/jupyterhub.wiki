@@ -17,14 +17,23 @@ This user shouldn't have a login shell or password (possible with -r).
 Next, you will need the [sudospawner](https://github.com/jupyter/sudospawner) custom Spawner to enable monitoring the single-user servers with sudo:
 
 ```bash
-sudo pip install git+https://github.com/jupyter/sudospawner
+sudo pip install sudospawner
 ```
 
-Give the new user sudo permissions *only for launching the sudospawner script*,
-by adding the following to /etc/sudoers (use `visudo` for safe editing of sudoers):
+Now we have to configure sudo to allow the Hub user (`rhea`) to launch the sudospawner script
+on behalf of our hub users (here zoe and wash).
+We want to confine these permissions to only what we really need.
+To do this we add to /etc/sudoers (use `visudo` for safe editing of sudoers): 
+
+1. specify the list of users for whom rhea can spawn servers (JUPYTER_USERS)
+2. specify the command that rhea can execute on behalf of users (JUPYTER_CMD)
+3. give rhea permission to run JUPYTER_CMD on behalf of JUPYTER_USERS without entering a password
+
+For example:
 
 ```bash
 # comma-separated whitelist of users that can spawn single-user servers
+# this should include all of your Hub users
 Runas_Alias JUPYTER_USERS = zoe, wash
 
 # the command(s) the Hub can run on behalf of the above users without needing a password
