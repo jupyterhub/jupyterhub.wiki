@@ -5,8 +5,8 @@ the simplest way to run it is as root, spawning user servers with [setuid](http:
 But this isn't especially safe, because you have a process running on the public web as root.
 Any vulnerability in the JupyterHub process could be pretty catastrophic.
 
-A more prudent way to run the server while preserving functionality
-is to create a dedicated user with sudo access restricted to launching and monitoring single-user servers.
+A **more prudent way** to run the server while preserving functionality
+is to create a dedicated user with **sudo access restricted to launching and monitoring single-user servers**.
 
 To do this, first create a user that will run the Hub:
 
