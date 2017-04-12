@@ -63,7 +63,7 @@ Test that the new user doesn't need to enter a password to run the sudospawner c
 
 This should prompt for your password to switch to rhea, but *not* prompt for any password for the second switch. It should show some help output about logging options:
 
-    $ sudo -u rhea sudo -n -u $USER sudospawner --help
+    $ sudo -u rhea sudo -n -u $USER /usr/local/bin/sudospawner --help
     Usage: /usr/local/bin/sudospawner [OPTIONS]
     
     Options:
