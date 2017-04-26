@@ -228,7 +228,7 @@
  ** Make sure all file link given in `jupyter_config.py` are proper.
 
 
-##Common issues with installation:
+## Common issues with installation:
 
         Common error raising error to check for.
 
@@ -259,7 +259,7 @@
     
     Probably file address of **mykey.key** or **mycert.pem** is wrong or doesn't exist 
 
-##References :
+## References :
 
 1. https://jupyterhub.readthedocs.org
 2. https://github.com/jupyter/jupyter/issues/71
