@@ -11,4 +11,5 @@
 
   - [Dummy Authenticator](https://github.com/yuvipanda/jupyterhub-dummy-authenticator) (For testing only! Not for production use.)
   - [LDAP Authenticator](http://github.com/yuvipanda/ldapauthenticator)
+  - [Kerberos Authenticator](https://github.com/bloomberg/jupyterhub-kdcauthenticator)
   - [REMOTE_USER Authenticator](https://github.com/cwaldbieser/jhub_remote_user_authenticator) (For when intermediate login infrastructure such as Apache offloads authentication and forwards REMOTE_USER header.)
