@@ -123,7 +123,8 @@
     So now all users notebooks will be under `~/notebooks` directory
 
     * Make sure to give full access to notebooks folder to your user (read/write/execute). You can check current access with:
-    `$ ls -la notebooks
+    
+    `$ ls -la notebooks`
 
 16. Now Edit `jupyterhub_config.py` as follows:
 
