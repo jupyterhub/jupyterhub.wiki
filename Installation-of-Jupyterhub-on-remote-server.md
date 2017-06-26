@@ -53,7 +53,7 @@
    interface of the proxy.
     To produce personal security certificates commands are as follows:
 
-    `$ openssl req ­x509 ­nodes ­days 365 ­newkey rsa:1024 ­keyout mykey.key ­out mycert.pem`
+    `$ openssl -req ­-x509 ­-nodes ­-days 365 ­-newkey rsa:1024 ­-keyout mykey.key ­-out mycert.pem`
     
     **Fill in the credentials.(even if you dont..It's ok!)
 
@@ -66,6 +66,8 @@
  so steps are as follows:
 
   1. Go to your Github profile > Settings > Oauth application
+
+  * it is more convenient to not use capital letters in GitHub username
 
   2. Register new application
 
@@ -87,6 +89,7 @@
 
     `$ sudo nano jupyterhub_config.py`
 
+    * Run this after #15 below
 
 12. Install OAuthenticator:
 
@@ -119,10 +122,12 @@
 
     So now all users notebooks will be under `~/notebooks` directory
 
+    * Make sure to give full access to notebooks folder to your user (read/write/execute). You can check current access with:
+    `$ ls -la notebooks
 
-16. Now Edit `jupyter_config.py` as follows:
+16. Now Edit `jupyterhub_config.py` as follows:
 
-    `$ sudo nano jupyter_config.py`
+    `$ sudo nano jupyterhub_config.py`
 
     ```python
     #-----------------------------------------------------------------------------------------------------------------------------------------------------
