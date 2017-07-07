@@ -156,7 +156,7 @@
     
     `$ jupyterhub`
 
-    Go to http://your_ip_address:8000
+    Go to https://your_ip_address:8000
 
     Your browser will raise "Untrusted certificates". 
     click on "Proceed anyways"
