@@ -236,6 +236,27 @@
 
 ## Run jupyterhub as a system service
 
+1. edit `/lib/systemd/system/jupyterhub.service` and `/etc/systemd/system/jupyterhub.service` as follows:
+
+   ```bash
+   [Unit]
+   Description=Jupyterhub
+
+   [Service]
+   User=root
+   Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
+   ExecStart=/usr/local/bin/jupyterhub -f /home/ubuntu/jupyterhub_config.py
+
+   [Install]
+   WantedBy=multi-user.target
+   ```
+
+2. `sudo systemctl daemon-reload` to load the config
+
+3. Now you can manage it using `sudo systemctl <start|stop|status> jupyterhub`
+
+4. To ensure it runs at startup `systemctl enable jupyterhub.service`
+
  Refer <https://github.com/jupyter/jupyterhub/wiki/Run-jupyterhub-as-a-system-service>
 
  ** Make sure all file link given in `jupyter_config.py` are proper.
