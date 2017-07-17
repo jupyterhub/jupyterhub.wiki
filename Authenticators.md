@@ -14,3 +14,5 @@
   - [Kerberos Authenticator](https://github.com/bloomberg/jupyterhub-kdcauthenticator)
   - [REMOTE_USER Authenticator](https://github.com/cwaldbieser/jhub_remote_user_authenticator) (For when intermediate login infrastructure such as Apache offloads authentication and forwards REMOTE_USER header.)
   - [JSONWebToken Authenticator](https://github.com/mogthesprog/jwtauthenticator) (For Authenticating/Authorising users based on a JSONWebToken forwarded in an `Authorization: bearer <token>` header.)
+  - [HashAuthenticator](https://github.com/pminkov/jupyterhub-hashauthenticator) (each user comes with a predefined password which is a hash of their username).
+
