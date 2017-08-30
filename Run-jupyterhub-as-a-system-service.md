@@ -32,9 +32,11 @@ WorkingDirectory=/etc/jupyterhub
 WantedBy=multi-user.target
 ```
 
-*NOTE*: You may need to add `After=network-online.target` in the `[Unit]` section, otherwise enabling this as a service on boot will fail if networking hasn't loaded yet.
+*NOTE*: You may need to add `After=network-online.target` in the `[Unit]` section, otherwise enabling this as a service on boot will fail if networking hasn't loaded yet. Set the correct `User` with correct permissions to run `/usr/bin/jupyterhub`. 
 
 Now run: `sudo systemctl daemon-reload`.  That's it!  Now you can use `sudo systemctl <start|stop|status> jupyterhub`.
+
+*NOTE*: Make sure to install `sudospawner.SudoSpawner` by running: `pip3 install git+https://github.com/jupyter/sudospawner`
 
 # Ubuntu/Debian Anaconda3 with systemd
 
