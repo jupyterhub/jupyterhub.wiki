@@ -3,7 +3,8 @@
 JupyterHub
 ==========
 
-- [[Home]] 
+- [[Home]]
+- [[Zero to JupyterHub]]
 - [[Authenticators]] 
 - [[Spawners]]
 - [[Community Deployment Notes]]
