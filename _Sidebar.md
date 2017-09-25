@@ -4,7 +4,7 @@ JupyterHub
 ==========
 
 - [[Home]]
-- [[Zero to JupyterHub]]
+- [[Zero to JupyterHub with Kubernetes Guide (newcomer friendly)]]
 - [[Authenticators]] 
 - [[Spawners]]
 - [[Community Deployment Notes]]
