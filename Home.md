@@ -2,6 +2,7 @@
 
 ## Resources
 
+* [Zero to JupyterHub Guide](https://github.com/jupyterhub/jupyterhub/wiki/Zero-to-JupyterHub-with-Kubernetes-Guide-(newcomer-friendly))
 * [[Authenticators]]
 * [[Spawners]]
 * [[Proxies]]
