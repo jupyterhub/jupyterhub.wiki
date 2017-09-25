@@ -4,6 +4,7 @@ Notes are pages created by community members to share configuration and environm
 
 ## Deployment and Installation
 
+* [Zero to JupyterHub Guide](https://github.com/jupyterhub/jupyterhub/wiki/Zero-to-JupyterHub-with-Kubernetes-Guide-(newcomer-friendly))
 * [Deploying JupyterHub on AWS](Deploying-JupyterHub-on-AWS)
 * [Deploying JupyterHub with SELinux and Fedora includes DockerHub image and SaltStack configuration](https://github.com/biviosoftware/salt-conf/tree/master/srv/salt/jupyterhub) shared by @robnagler
 * [Installation of JupyterHub on a Remote Server](Installation-of-Jupyterhub-on-remote-server)
