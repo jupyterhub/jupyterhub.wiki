@@ -36,7 +36,7 @@ For example:
 ```bash
 # comma-separated whitelist of users that can spawn single-user servers
 # this should include all of your Hub users
-Runas_Alias JUPYTER_USERS = zoe, wash
+Runas_Alias JUPYTER_USERS = rhea, zoe, wash
 
 # the command(s) the Hub can run on behalf of the above users without needing a password
 # the exact path may differ, depending on how sudospawner was installed
