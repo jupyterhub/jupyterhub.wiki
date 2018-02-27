@@ -9,6 +9,7 @@
 - [ImageSpawner](https://github.com/ryanlovett/imagespawner) for allowing users to choose which Docker image to spawn.
 - [KubeSpawner](https://github.com/jupyterhub/kubespawner) for use with [Kubernetes](https://k8s.io).
 - [MarathonSpawner](https://github.com/vigsterkr/marathonspawner) for spawning instances on Marathon.
+- [UCRSpawner](https://github.com/dtaniwaki/ucrspawner) for spawning GPU instances on Marathon.
 - [RemoteSpawner](https://github.com/zonca/remotespawner)
 - [SimpleSpawner](https://github.com/yuvipanda/jupyterhub-simplespawner), for testing purposes.
 - [SystemdSpawner](https://github.com/jupyterhub/systemdspawner), spawns notebooks with the isolation / security benefits of containers without the complexity of image management.
