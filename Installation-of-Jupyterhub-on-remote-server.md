@@ -300,6 +300,7 @@
 3. https://github.com/zeromq/pyzmq/issues/193
 4. Use link https://gitter.im/jupyter/jupyterhub
     <br>Most useful for quick responses.
+5. https://mohanamuraligurunathan.blogspot.in/2018/04/jupyterhub-offline-install-without.html
 
 
 ### I Hope this is Helpful! :+1: :smile: :v:
