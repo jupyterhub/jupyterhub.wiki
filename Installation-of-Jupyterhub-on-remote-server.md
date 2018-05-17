@@ -20,11 +20,11 @@
 
 2. Installing Python3 (dependency of jupyterhub is on python3)
 
-    `$ sudo apt-get install python3-pip`
+    `$ sudo apt-get -y install python3-pip`
 
 3. Install nodejs/npm
 
-    `$ sudo apt-get install npm nodejs-legacy`
+    `$ sudo apt-get -y install npm nodejs-legacy`
 
 4. Install proxy with npm
 
@@ -187,7 +187,7 @@
 
         if you dont have pip (of python2)
 
-            1.`$ sudo apt-get install python-pip`
+            1.`$ sudo apt-get -y install python-pip`
 
             if you get compilation error as :
 
