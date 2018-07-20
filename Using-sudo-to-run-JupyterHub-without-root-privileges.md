@@ -46,10 +46,11 @@ Cmnd_Alias JUPYTER_CMD = /usr/local/bin/sudospawner
 # of the above users without prompting for a password
 rhea ALL=(JUPYTER_USERS) NOPASSWD:JUPYTER_CMD
 ```
-It might be usefull to modifiy ```secure_path``` to add commands in path.
+It might be useful to modifiy ```secure_path``` to add commands in path.
 
-As an alternative to add every user to the ```/etc/sudoers``` file, you can use a group in the last line, instead of JUPYTER_USERS:
+As an alternative to add every user to the ```/etc/sudoers``` file, you can use a group reference at the end of the file, instead of JUPYTER_USERS.  The following two lines added to the sudoers file allow 1) the group to execute sudo as user 'rhea', and 2) rhea to run as a designated 'jupyterhub' group user the JUPYTER_CMD with no password prompt.  Without the first line, you may get an error like: 'zoe is not in the sudoers file.  This incident will be reported.'  This error will also appear unless you add the new users to the jupyterhub group, as shown in the next example.
 ```bash
+%jupyterhub ALL=(rhea) /usr/bin/sudo
 rhea ALL=(%jupyterhub) NOPASSWD:JUPYTER_CMD
 ```
 
