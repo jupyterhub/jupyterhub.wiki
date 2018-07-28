@@ -2,12 +2,8 @@
 
 ## Custom Authenticators for JupyterHub
 
-### OAuth
 
   - [GitHub/BitBucket/MediaWiki/CILogon/Google OAuth](https://github.com/jupyterhub/oauthenticator)
-  - [Local+Google OAuth](https://github.com/compmodels/jupyterhub/blob/master/docker_oauth.py) (from within a Docker container)
-
-### Other
 
   - [Dummy Authenticator](https://github.com/yuvipanda/jupyterhub-dummy-authenticator) (For testing only! Not for production use.)
   - [LDAP Authenticator](http://github.com/yuvipanda/ldapauthenticator)
@@ -17,3 +13,7 @@
   - [HashAuthenticator](https://github.com/thedataincubator/jupyterhub-hashauthenticator) (Each user comes with a predefined password which is a hash of their username.  A separate authenticator may be used for admins.)
   - [CASAuthenticator](https://github.com/cwaldbieser/jhub_cas_authenticator) for 
     [CAS Single Sign-on SSO](https://apereo.github.io/cas/5.1.x/protocol/CAS-Protocol-Specification.html)
+
+### Example setups
+
+  - [Local+Google OAuth](https://github.com/compmodels/jupyterhub/blob/master/docker_oauth.py) (from within a Docker container)
