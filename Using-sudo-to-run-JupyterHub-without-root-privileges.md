@@ -110,7 +110,7 @@ If you want jupyterhub to serve pages on a restrict port (such as port 80 for ht
 
 However, you may want to further understand the consequences of this.
 
-You may also be interested in limiting the amount of CPU any process can use on your server. `cpulimit` is a useful tool that is available for many Linux distributions' packaging system. This can be used to keep any user's process from using too much CPU cycles. You can configure it accoring to [these instructions](http://ubuntuforums.org/showthread.php?t=992706).
+You may also be interested in limiting the amount of CPU any process can use on your server. `cpulimit` is a useful tool that is available for many Linux distributions' packaging system. This can be used to keep any user's process from using too much CPU cycles. You can configure it according to [these instructions](http://ubuntuforums.org/showthread.php?t=992706).
 
 
 ### FreeBSD
