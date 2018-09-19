@@ -6,6 +6,7 @@
 - [DockerSpawner](https://github.com/jupyterhub/dockerspawner), which actually has two different spawners in it:
     - [dockerspawner.DockerSpawner](https://github.com/jupyterhub/dockerspawner/blob/master/dockerspawner/dockerspawner.py), for spawning identical Docker containers for each user
     - [dockerspawner.SystemUserSpawner](https://github.com/jupyterhub/dockerspawner/blob/master/dockerspawner/systemuserspawner.py), for spawning Docker containers with an environment and home directory for each user
+- [FargateSpawner](https://github.com/uktrade/fargatespawner) for spawning Docker containers on AWS Fargate (ECS)
 - [ImageSpawner](https://github.com/ryanlovett/imagespawner) for allowing users to choose which Docker image to spawn.
 - [KubeSpawner](https://github.com/jupyterhub/kubespawner) for use with [Kubernetes](https://k8s.io).
 - [MarathonSpawner](https://github.com/vigsterkr/marathonspawner) for spawning instances on Marathon.
