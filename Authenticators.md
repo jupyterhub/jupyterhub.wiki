@@ -13,6 +13,7 @@
   - [HashAuthenticator](https://github.com/thedataincubator/jupyterhub-hashauthenticator) (Each user comes with a predefined password which is a hash of their username.  A separate authenticator may be used for admins.)
   - [CASAuthenticator](https://github.com/cwaldbieser/jhub_cas_authenticator) for 
     [CAS Single Sign-on SSO](https://apereo.github.io/cas/5.1.x/protocol/CAS-Protocol-Specification.html)
+  - [Shibboleth Authenticator](https://github.com/gesiscss/jhub_shibboleth_auth)
 
 ### Example setups
 
