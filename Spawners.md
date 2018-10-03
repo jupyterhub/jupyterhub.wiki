@@ -11,7 +11,7 @@
 - [KubeSpawner](https://github.com/jupyterhub/kubespawner) for use with [Kubernetes](https://k8s.io).
 - [MarathonSpawner](https://github.com/vigsterkr/marathonspawner) for spawning instances on Marathon.
 - [UCRSpawner](https://github.com/dtaniwaki/ucrspawner) for spawning GPU instances on Marathon.
-- [RemoteSpawner](https://github.com/zonca/remotespawner)
+- [RemoteSpawner](https://github.com/zonca/remotespawner) (Archived, no longer maintained)
 - [SimpleSpawner](https://github.com/yuvipanda/jupyterhub-simplespawner), for testing purposes.
 - [SystemdSpawner](https://github.com/jupyterhub/systemdspawner), spawns notebooks with the isolation / security benefits of containers without the complexity of image management.
 - [SudoSpawner](https://github.com/jupyterhub/sudospawner) uses sudo. SystemdSpawner is recommended instead of SudoSpawner, if it is available to you.
