@@ -150,11 +150,6 @@
     c.JupyterHub.ssl_key = 'mykey.key'
     c.JupyterHub.cookie_secret_file = '/home/ubuntu/jupyterhub_cookie_secret'
     c.JupyterHub.proxy_cmd = ['/usr/local/bin/configurable-http-proxy']
-
-    # Let the Systemctl aware of all the environment path
-    import os
-    for var in os.environ:
-        c.Spawner.env_keep.append(var)
     ```
     
     Ctrl + X and press 'Y' for yes to save this file.
