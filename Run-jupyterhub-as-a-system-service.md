@@ -59,7 +59,7 @@ WantedBy=multi-user.target
 If you want `c.JupyterHub.cleanup_servers = False` in the JupyterHub config to be respected by systemd, you need to add `KillMode=process` in the `[Service]` section. By default systemd kills all child processes on exit.
 
 As above use `sudo systemctl daemon-reload` and `sudo systemctl <start|stop|status> jupyterhub`.
-`sudo systemctl enable jupyterhub` will make jupyterhub automatical start when boot.
+`sudo systemctl enable jupyterhub` will make jupyterhub automatically start when boot.
 
 *NOTE*: This was for an anaconda3 install and so we added the anaconda3 to the path.
 
