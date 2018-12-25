@@ -3,18 +3,18 @@
 1. Linux Anaconda Installation
 (Anaconda conveniently installs Python, the Jupyter Notebook, and other commonly used packages for scientific computing and data science. )
 
-    * Go to : [Continuum Analytics - Anaconda Downloads](https://www.continuum.io/downloads)
+    * Go to : [Continuum Analytics - Anaconda Downloads](https://www.continuum.io/download)
 
     * Under Linux Anaconda Installation (copy link of 64 bit):
     On Terminal
 
-        `$ wget https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda2-4.0.0-Linux-x86_64.sh`
+        `$ wget https://repo.continuum.io/archive/Anaconda3-2018.12-Linux-x86_64.sh`
 
         It will download Anaconda*.sh file
 
     * Installing by using following command:
 
-        `$ bash Anaconda2-4.0.0-Linux-x86_64.sh`
+        `$ bash Anaconda3-2018.12-Linux-x86_64.sh`
 
         Enter(many times) >> yes >> give directory or keep it as Default
 
@@ -24,17 +24,17 @@
 
 3. Install nodejs/npm
 
-    `$ sudo apt-get -y install npm nodejs-legacy`
+    `$ sudo apt-get -y install npm nodejs`
 
-4. Install proxy with npm
+4. Install proxy with npm (you may need to use `sudo`)
 
     `$ npm install -g configurable-http-proxy`
 
-5. Install Jupyterhub
+5. Install Jupyterhub (you may need to use `sudo`)
 
-    `$ pip3 install jupyterhub`
+    `$ pip3 install jupyterhub` 
 
-6. Install Jupyter notebook (/upgrade)
+6. Install Jupyter notebook (/upgrade) (you may need to use `sudo`)
 
     `$ pip3 install --upgrade notebook`
 
