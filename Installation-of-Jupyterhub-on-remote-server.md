@@ -53,8 +53,8 @@
    interface of the proxy.
     To produce personal security certificates commands are as follows:
 
-    `$ openssl req ­-x509 ­-nodes ­-days 365 ­-newkey rsa:1024 ­-keyout mykey.key ­-out mycert.pem`
-    
+    `$ openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout mykey.key -out mycert.pem`
+
     **Fill in the credentials.(even if you dont..It's ok!)
 
 
