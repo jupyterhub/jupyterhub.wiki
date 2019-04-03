@@ -63,5 +63,51 @@ As above use `sudo systemctl daemon-reload` and `sudo systemctl <start|stop|stat
 
 *NOTE*: This was for an anaconda3 install and so we added the anaconda3 to the path.
 
+# OSX
+
+Add your jupyterhub_config.py in /etc/jupyterhub (create directory if non-existent).
+Create the file /Library/LaunchDaemons/com.jupyterhub.plist and paste this 
+and edit for path to jupyterhub:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>Label</key>
+        <string>com.jupyterhub.app</string>
+        <key>ProgramArguments</key>
+        <array>
+            <string>/opt/anaconda3/bin/jupyterhub</string>
+            <string>-f</string>
+            <string>/etc/jupyterhub/jupyterhub_config.py</string>
+        </array>
+        <key>KeepAlive</key>
+        <true/>
+        <key>StandardErrorPath</key>
+        <string>/var/log/jupyterhuberr.log</string>
+        <key>StandardOutPath</key>
+        <string>/var/log/jupyterhubout.log</string>
+        <key>EnvironmentVariables</key>
+        <dict>
+          <key>PATH</key>
+            <string><![CDATA[/usr/local/bin:/usr/local/sbin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/anaconda3/bin]]></string>
+        </dict>
+
+    </dict>
+</plist>
+```
+
+Load and start the service with:
+
+```
+sudo launchctl load -w /Library/LaunchDaemons/com.jupyterhub.plist
+sudo launchctl start -w /Library/LaunchDaemons/com.jupyterhub.plist
+```
+
+Your jupyterhub should be accessible at localhost:8000 (with default config)
+If not, you can use the `/var/log/system.log | grep jupyter` and the output
+of /var/log/jupyterhubout.log for debugging.
+
 # Other
 You may want to check https://github.com/jupyter/jupyterhub/issues/317 or share your tips ;)
