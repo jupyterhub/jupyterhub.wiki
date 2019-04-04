@@ -8,7 +8,8 @@ If you add new content, please ensure that for any added talk or presentation in
    - **JupyterHub: A "Thing Explainer" Overview.** Presented at JupyterDay Atlanta 2016 by Carol Willing.
      The talk is focused on providing a high level understanding of JupyterHub.
      [Repo](https://github.com/willingc/jupyterhub-jupday-2016) |
-     [Slides](http://www.slideshare.net/willingc/jupyterhub-a-thing-explainer-overview)
+     [Slides](http://www.slideshare.net/willingc/jupyterhub-a-thing-explainer-overview)|
+     [the video on YouTube](https://youtu.be/4GJFNQBB26s).
 
 1. JupyterHub in Depth
    - **JupyterHub: Deploying Jupyter Notebooks for students and researchers.** PyData London 2016
