@@ -6,6 +6,8 @@ Save [https://gist.github.com/lambdalisue/f01c5a65e81100356379](https://gist.git
 $ sudo chmod +x /etc/init.d/jupyterhub
 # Create a default config to /etc/jupyterhub/jupyterhub_config.py
 $ sudo jupyterhub --generate-config -f /etc/jupyterhub/jupyterhub_config.py
+# Reload systemctl daemon to notice the init.d script
+$ sudo systemctl daemon-reload
 # Start jupyterhub
 $ sudo service jupyterhub start
 # Stop jupyterhub
