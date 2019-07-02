@@ -25,7 +25,7 @@ sudo pip install sudospawner
 Now we have to configure sudo to allow the Hub user (`rhea`) to launch the sudospawner script
 on behalf of our hub users (here zoe and wash).
 We want to confine these permissions to only what we really need.
-To do this we add to /etc/sudoers (use `visudo` for safe editing of sudoers): 
+To do this we add to `/etc/sudoers` (use `visudo` for safe editing of sudoers): 
 
 1. specify the list of users for whom rhea can spawn servers (JUPYTER_USERS)
 2. specify the command that rhea can execute on behalf of users (JUPYTER_CMD)
