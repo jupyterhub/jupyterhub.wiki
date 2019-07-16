@@ -7,8 +7,7 @@
 
   - [Dummy Authenticator](https://github.com/yuvipanda/jupyterhub-dummy-authenticator) (For testing only! Not for production use.)
   - [LDAP Authenticator](https://github.com/jupyterhub/ldapauthenticator)
-  - [Kerberos Authenticator](https://github.com/jcrist/kerberosauthenticator): authentication using Kerberos
-  - [KDC Authenticator](https://github.com/titan550/jupyterhub-kdcauthenticator)
+  - [Kerberos Authenticator](https://github.com/jupyterhub/kerberosauthenticator): authentication using Kerberos
   - [REMOTE_USER Authenticator](https://github.com/cwaldbieser/jhub_remote_user_authenticator) (For when intermediate login infrastructure such as Apache offloads authentication and forwards REMOTE_USER header.)
   - [JSONWebToken Authenticator](https://github.com/mogthesprog/jwtauthenticator) (For Authenticating/Authorising users based on a JSONWebToken forwarded in an `Authorization: bearer <token>` header.)
   - [HashAuthenticator](https://github.com/thedataincubator/jupyterhub-hashauthenticator) (Each user comes with a predefined password which is a hash of their username.  A separate authenticator may be used for admins.)
