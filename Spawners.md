@@ -16,4 +16,4 @@
 - [SystemdSpawner](https://github.com/jupyterhub/systemdspawner), spawns notebooks with the isolation / security benefits of containers without the complexity of image management.
 - [SudoSpawner](https://github.com/jupyterhub/sudospawner) uses sudo. SystemdSpawner is recommended instead of SudoSpawner, if it is available to you.
 - [WrapSpawner](https://github.com/jupyterhub/wrapspawner) allows spawner class and options to be chosen at runtime. Includes ProfilesSpawner for doing this from a spawner options form. Formerly part of [BatchSpawner](https://github.com/jupyterhub/batchspawner).
-- [YarnSpawner](https://github.com/jcrist/yarnspawner) for spawning instances on an Apache Hadoop/YARN cluster.
+- [YarnSpawner](https://github.com/jupyterhub/yarnspawner) for spawning instances on an Apache Hadoop/YARN cluster.
