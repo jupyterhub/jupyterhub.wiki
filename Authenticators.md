@@ -6,6 +6,7 @@
   - [GitHub/BitBucket/MediaWiki/CILogon/Google OAuth](https://github.com/jupyterhub/oauthenticator)
 
   - [Dummy Authenticator](https://github.com/yuvipanda/jupyterhub-dummy-authenticator) (For testing only! Not for production use.)
+  - [Native Authenticator](https://github.com/jupyterhub/nativeauthenticator): Native (to Jupyterhub) authentication with signup, password, optional 2fa and more. 
   - [LDAP Authenticator](https://github.com/jupyterhub/ldapauthenticator)
   - [Kerberos Authenticator](https://github.com/jupyterhub/kerberosauthenticator): authentication using Kerberos
   - [REMOTE_USER Authenticator](https://github.com/cwaldbieser/jhub_remote_user_authenticator) (For when intermediate login infrastructure such as Apache offloads authentication and forwards REMOTE_USER header.)
