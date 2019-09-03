@@ -16,6 +16,7 @@
     [CAS Single Sign-on SSO](https://apereo.github.io/cas/5.1.x/protocol/CAS-Protocol-Specification.html)
   - [SAML Authenticator](https://github.com/bluedatainc/jupyterhub-samlauthenticator)
   - [LTI Authenticator](https://github.com/jupyterhub/ltiauthenticator) - for EdX, Canvas, Moodle and other tools supporting the [LTI standard](https://www.imsglobal.org/activity/learning-tools-interoperability)
+  - [SSH Authenticator](https://github.com/andreas-h/sshauthenticator) validates username and password by attempting SSH login to a specific host
 
 ### Example setups
 
