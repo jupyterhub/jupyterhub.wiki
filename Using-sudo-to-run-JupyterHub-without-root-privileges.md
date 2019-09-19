@@ -14,7 +14,7 @@ To do this, first create a user that will run the Hub:
 
     sudo useradd rhea
 
-This user shouldn't have a login shell or password (possible with -r).
+This user shouldn't have a login shell or password (possible with `-r -s /bin/false`).
 
 Next, you will need the [sudospawner](https://github.com/jupyter/sudospawner) custom Spawner to enable monitoring the single-user servers with sudo:
 
