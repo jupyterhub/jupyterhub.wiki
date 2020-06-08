@@ -1,4 +1,4 @@
-To debug jupyterhub, launch it using ```jupyter_config.py``` with the following values set : 
+To debug jupyterhub, launch it using ```jupyterhub_config.py``` with the following values set : 
 ```python
 # Set the log level by value or name.
 c.JupyterHub.log_level = 'DEBUG'
