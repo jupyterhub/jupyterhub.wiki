@@ -288,6 +288,13 @@
     
     Probably file address of **mykey.key** or **mycert.pem** is wrong or doesn't exist 
 
+5. `Unhandled error starting user_name's server: Exception occurred in preexec_fn.`
+    
+   Probably JupyterHub cannot change the user to `user_name`. You may have to start `jupyterhub` with `sudo`:
+   
+        `$ sudo jupyterhub`
+
+
 ## References :
 
 1. https://jupyterhub.readthedocs.org
