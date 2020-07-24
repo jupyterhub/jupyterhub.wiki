@@ -65,7 +65,7 @@
 10. We will use Github OAuthentication as our Authenticator.
  so steps are as follows:
 
-  1. Go to your Github profile > Settings > Oauth application
+  1. Go to your Github profile > Settings > Developer settings > Oauth application
 
   * it is more convenient to not use capital letters in GitHub username
 
