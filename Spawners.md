@@ -9,7 +9,7 @@
 - [FargateSpawner](https://github.com/uktrade/fargatespawner) for spawning Docker containers on AWS Fargate (ECS)
 - [ImageSpawner](https://github.com/ryanlovett/imagespawner) for allowing users to choose which Docker image to spawn.
 - [KubeSpawner](https://github.com/jupyterhub/kubespawner) for use with [Kubernetes](https://k8s.io).
-- [libcloudSpawner](https://github.com/tristanlt/jupyter-libcloudspawner) for spawning [OpenStack] instance ([doc])(https://jupyter-libcloudspawner.readthedocs.io/en/latest/about.html)
+- [libcloudSpawner](https://github.com/tristanlt/jupyter-libcloudspawner) for spawning [OpenStack] instance ([doc](https://jupyter-libcloudspawner.readthedocs.io/en/latest/about.html))
 - [MarathonSpawner](https://github.com/vigsterkr/marathonspawner) for spawning instances on Marathon.
 - [UCRSpawner](https://github.com/dtaniwaki/ucrspawner) for spawning GPU instances on Marathon.
 - [RemoteSpawner](https://github.com/zonca/remotespawner) (Archived, no longer maintained)
