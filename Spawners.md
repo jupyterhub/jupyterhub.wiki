@@ -13,7 +13,7 @@
 - [MarathonSpawner](https://github.com/vigsterkr/marathonspawner) for spawning instances on Marathon.
 - [UCRSpawner](https://github.com/dtaniwaki/ucrspawner) for spawning GPU instances on Marathon.
 - [RemoteSpawner](https://github.com/zonca/remotespawner) (Archived, no longer maintained)
-- [SimpleSpawner](https://github.com/jupyterhub/jupyterhub/blob/2.0.2/jupyterhub/spawner.py#L1640), for testing purposes.
+- [SimpleSpawner](https://github.com/jupyterhub/jupyterhub/blob/main/jupyterhub/spawner.py#L1648), for testing purposes.
 - [SystemdSpawner](https://github.com/jupyterhub/systemdspawner), spawns notebooks with the isolation / security benefits of containers without the complexity of image management.
 - [SudoSpawner](https://github.com/jupyterhub/sudospawner) uses sudo. SystemdSpawner is recommended instead of SudoSpawner, if it is available to you.
 - [WrapSpawner](https://github.com/jupyterhub/wrapspawner) allows spawner class and options to be chosen at runtime. Includes ProfilesSpawner for doing this from a spawner options form. Formerly part of [BatchSpawner](https://github.com/jupyterhub/batchspawner).
