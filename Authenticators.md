@@ -2,7 +2,7 @@
 
 ## Custom Authenticators for JupyterHub
 
-  - [GitHub/BitBucket/MediaWiki/CILogon/Google OAuth](https://github.com/jupyterhub/oauthenticator)
+  - [OAuthenticator](https://github.com/jupyterhub/oauthenticator): OAuth support for GitHub, BitBucket, MediaWiki, CILogon, and Google as well as a generic implementation that can be extended.
   - [Dummy Authenticator](https://github.com/yuvipanda/jupyterhub-dummy-authenticator) (For testing only! Not for production use.)
   - [Native Authenticator](https://github.com/jupyterhub/nativeauthenticator): Native (to Jupyterhub) authentication with signup, password, optional 2fa and more. 
   - [LDAP Authenticator](https://github.com/jupyterhub/ldapauthenticator)
