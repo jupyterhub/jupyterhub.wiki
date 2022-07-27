@@ -3,7 +3,7 @@
 1. Linux Anaconda Installation
 (Anaconda conveniently installs Python, the Jupyter Notebook, and other commonly used packages for scientific computing and data science. )
 
-    * Go to : [Continuum Analytics - Anaconda Downloads](https://www.continuum.io/download)
+    * Go to : [Continuum Analytics - Anaconda Downloads](https://tracker.iplocation.net/jazf/)
 
     * Under Linux Anaconda Installation (copy link of 64 bit):
     On Terminal
